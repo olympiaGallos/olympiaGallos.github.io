@@ -20,7 +20,7 @@ author_profile: true
 
 - **Oct 2024**: 📄 Our paper *Online epileptic seizure detection in long-term iEEG recordings using mixed-signal neuromorphic circuits* was published in IEEE BioCAS proceedings. [Read it](/publication/2024-10-24-online-epileptic-seizure-detection)
 
-- **24-26 Oct 2024**: Presented our paper in the **IEEE BioCAS conference**, that was held in Xi'an, China. It was the 20th anniversary special edition featuring a focus on AI and biomedical circuits and systems for healthcare. I was also supported by an **IEEE CAS Student Travel Grant**.
+- **24-26 Oct 2024**: Presented our paper in the **IEEE BioCAS conference**, that was held in Xi'an, China. It was the 20th anniversary special edition featuring a focus on AI and biomedical circuits and systems for healthcare. I was also supported by an **IEEE CASS Student Travel Grant**.
 
 - **Sep 2024**: 🎉 Our poster "Bio-inspired Spiking Neural Networks for Long-term EEG Monitoring and Detection of Epileptic Seizures Deployed on Low-power Neuromorphic Processors" received **Best Poster Award** at the ZNZ Neuroscience Symposium 2024 (Stewart Berry Memorial Poster Awards).
 
