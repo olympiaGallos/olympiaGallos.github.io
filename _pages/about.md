@@ -1,15 +1,15 @@
 ---
 permalink: /
-title: "Hi there, I'm Olympia 🙋🏻‍♀️. Welcome 🌱"
+title: "Hi there, I'm Olympia 🙋🏻‍♀️. Welcome!"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---  
   
-# ABOUT ME 🌊
+# ABOUT ME 
 
-I am a PhD candidate in the joint [Neuroscience PhD Program of UZH and ETH Zurich](https://www.neuroscience.uzh.ch/en.html), working in the [Neuromorphic Cognitive Systems (NCS)](https://www.ini.uzh.ch/en/research/groups/ncs.html) group at the [Institute of Neuroinformatics (INI)](https://www.ini.uzh.ch/en.html), Irchel Campus, under the supervision of Prof. Giacomo Indiveri. Before moving to Zurich, I earned my Integrated Master of Engineering (MEng) in [Electrical and Computer Engineering (ECE)](https://www.ece.tuc.gr/en/home) from the [Technical University of Crete (TUC)](https://www.tuc.gr/en/home). My path into “Neuro-AI*” began when first started analysing human EEG signals (during my master thesis), that led to a deep fascination for the brain's circuits, dynamics and intelligence. I was also interested in translational research early on my engineering training and finding a computational path to improving our understanding and way of treating brain disorders. This drive turned that curiosity into starting a phd in neuroscience, with a research focus that combines broadly signal processing, neuromorphic engineering and epilepsy. 
+I am a PhD candidate in the joint [Neuroscience PhD Program of UZH and ETH Zurich](https://www.neuroscience.uzh.ch/en.html), working in the [Neuromorphic Cognitive Systems (NCS)](https://www.ini.uzh.ch/en/research/groups/ncs.html) group at the [Institute of Neuroinformatics (INI)](https://www.ini.uzh.ch/en.html), Irchel Campus, under the supervision of Prof. Giacomo Indiveri. Before moving to Zurich, I earned my Integrated Master of Engineering (MEng) in [Electrical and Computer Engineering (ECE)](https://www.ece.tuc.gr/en/home) from the [Technical University of Crete (TUC)](https://www.tuc.gr/en/home). My path into “Neuro-AI” began when first started analysing human EEG signals (during my master thesis), that led to a deep fascination for the brain's circuits, dynamics and intelligence. I was also interested in translational research early on my engineering training and finding a computational path to improving our understanding and way of treating brain disorders. This drive turned that curiosity into starting a phd in neuroscience, with a research focus that combines broadly signal processing, neuromorphic engineering and epilepsy. 
 
 ## GET IN TOUCH 📬
 
