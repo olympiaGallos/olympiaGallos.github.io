@@ -9,30 +9,32 @@ main:
     
   #- title: "Portfolio"
   #  url: /portfolio/
-
   - title: "News"
     url: /news/
 
-  - title: "Publications"
+  - title: "Research
     url: /publications/
     
   - title: "Blog Posts"
     url: /posts/
 
-  - title: "CV"
-    url: /cv/
-
-  - title: "Projects"
-    url: /projects/
-
-  - title: "Workshops"
-    url: /workshops/
-
-  - title: "Photography"
-    url: /photography/
+  #- title: "CV"
+  #  url: /cv/
 
   - title: "Random"
     url: /random/
+
+  #- title: "Projects"
+  #  url: /projects/
+
+  #- title: "Workshops"
+  #  url: /workshops/
+
+  #- title: "Photography"
+  #  url: /photography/
+
+  #- title: "Random"
+  #  url: /random/
 
   #- title: "Guide"
   #  url: /markdown/

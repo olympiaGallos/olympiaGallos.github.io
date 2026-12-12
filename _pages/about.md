@@ -7,15 +7,9 @@ redirect_from:
   - /about.html
 ---  
   
-  
 # ABOUT ME 🌊
 
-- I have earned my BSc and Integrated Master of Engineering (MEng) in [Electrical Engineering and Computer Engineering (ECE)](https://www.ece.tuc.gr/en/home) from the [Technical University of Crete (TUC)](https://www.tuc.gr/en/home). 
-- I am currently enrolled in the joint [Neuroscience PhD program of UZH/ETH](https://www.neuroscience.uzh.ch/en.html) and working towards my PhD thesis in the interdisciplinary field of **Neuro-AI** (intersection of **Neuroscience and Artificial Intelligence**) and **Epilepsy research**. 
-- I am working at the [Institute of Neuroinformatics](https://www.ini.uzh.ch/en.html), [UZH](https://www.uzh.ch/en.html) and [ETH](https://ethz.ch/en.html) Zurich, in the [Neuromorphic Cognitive Systems (NCS)](https://www.ini.uzh.ch/en/research/groups/ncs.html) group, supervisor: prof. Giacomo Indiveri.
-- On my way to become a **neuromorph** 🧠 and translate my skills to the development of neuromorphic algorithms that tackle pressing biomedical challenges (such as epileptic seizure detection).
-- I am highly interested in **Neuromorphic Intelligence**, **Applied Machine Learning** and **data-driven tools** that can transform how we understand and treat biomedical conditions.
-- My master thesis titled "Delineating the Epileptogenic Zone by Accurately Determining the High Frequency Oscillation (HFO) Area using Classification of the Extracted Features" introduced me to novel epileptic biomarkers, EEG analysis and involved feature engineering and supervised machine learning algorithms. 
+I am a PhD candidate in the joint [Neuroscience PhD Program of UZH and ETH Zurich](https://www.neuroscience.uzh.ch/en.html), working in the [Neuromorphic Cognitive Systems (NCS)](https://www.ini.uzh.ch/en/research/groups/ncs.html) group at the [Institute of Neuroinformatics (INI)](https://www.ini.uzh.ch/en.html), Irchel Campus, under the supervision of Prof. Giacomo Indiveri. Before moving to Zurich, I earned my Integrated Master of Engineering (MEng) in [Electrical and Computer Engineering (ECE)](https://www.ece.tuc.gr/en/home) from the [Technical University of Crete (TUC)](https://www.tuc.gr/en/home). My path into “Neuro-AI*” began when first started analysing human EEG signals (during my master thesis), that led to a deep fascination for the brain's circuits, dynamics and intelligence. I was also interested in translational research early on my engineering training and finding a computational path to improving our understanding and way of treating brain disorders. This drive turned that curiosity into starting a phd in neuroscience, with a research focus that combines broadly signal processing, neuromorphic engineering and epilepsy. 
 
 ## GET IN TOUCH 📬
 
@@ -24,17 +18,16 @@ redirect_from:
   
 # A BIT MORE PERSONAL
 
-- 🇬🇷 I am from Greece and have spent nearly all my life in the 2 biggest greek islands, always close to the sea💙. I grew up in Chalkida-Evoia Island, and moved to Chania on Crete for my studies at 18y. I spent nearly six unforgettable years there. During late-covid period, when I turned 25, I embarked on a new adventure and moved to Switzerland🇨🇭. After a short-term internship period in Lausanne, I transitioned into my PhD journey in Zurich (#noregrets). Though I miss the sea, the rivers and lakes here offer their own charm. And of course... it's time to see mountains (Mountains, Gandalf!)⛰🧗🏔
-- 🎸🎼 I love arts in general but above all playing music and singing.
-- 🏀 I am a big fan of basketball and used to play since childhood!
-- 📸 Wherever I go, I make sure to capture each moment through my lenses, ensuring that every little experience is immortalized. Photography is another long-lasting passion of mine that also goes hand in hand with traveling.
+- 🇬🇷 I am from Greece and have spent nearly all my life in the 2 biggest greek islands, always close to the sea 🌊💙. I grew up in Chalkida-Evoia Island, and moved to Chania in Crete for my studies at 18y. I spent nearly six unforgettable years there. During late-covid period, when I turned 25, I embarked on a new adventure and moved to Switzerland🇨🇭. After a short-term internship period in Lausanne, I transitioned into my PhD journey in Zurich (#noregrets). Though I miss the sea, the rivers and lakes here offer their own charm. And of course... it's time to see mountains (Mountains, Gandalf!)⛰🧗🏔
+- 📚 Browse books I am currently reading or some that have enjoyed over the years on my [Goodreads profile](https://www.goodreads.com/user/show/199628539-olympia-gallou).
+- 🎼 I love playing music and singing.
+- 🏀 Big fan of basketball (used to play since childhood)! But I like most sports. 
+- 📸 Wherever I go, I like to capture each moment through my lenses. Photography is another long-lasting passion of mine that also goes hand in hand with traveling.
 - 🌿 Living in Switzerland has helped me to indulge more in nature and hiking in my free time.
-   
+*Coming soon:* A dedicated corner featuring random stuff, my favorite films, archived writing that has never seen the light of day, and curated food-for-thought from around the web.
+
   
-## COLLABORATIONS & STUDENT PROJECTS 🦾
+## COLLABORATIONS & STUDENT PROJECTS 
 
-Feel free to contact me if you are interested in spiking neural networks, neuromorphic edge computing, brain computer interfaces, wearable biomedical devices, learning algorithms, etc. 
-
-I'm always eager to hear new ideas and feedback and open to collaborations. 
-
-Also, please reach out if you are a bachelor/master student and would like to do a (semester) project or your thesis in our group/with me! 
+I am always eager to hear new ideas, exchange feedback, and explore collaborations. Feel free to reach out if your interests overlap with any of the following: **spiking neural networks**, **BCIs**, **wearable biomedical devices**, **applied machine learning**, **edge computing**, or **neuromorphic learning algorithms**.
+If you are a student (bachelor or master) interested in our group at the [Institute of Neuroinformatics (you can read more about the INI's mission here)](https://www.ini.uzh.ch/en.html) and would like to pursue a **semester project**, **internship**, or **thesis** with our group or with me, please reach out 🦾
